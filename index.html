@@ -2,155 +2,137 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Loopy — Real-time camera transformation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Loopy: change how you look and sound, live</title>
+  <meta name="description" content="Loopy apps for Windows and Mac: Loopy transforms your camera in real time, and Loopy Voice changes and translates your voice live in Discord, Zoom and games." />
+  <meta property="og:title" content="Loopy: change how you look and sound, live" />
+  <meta property="og:description" content="Loopy apps for Windows and Mac: Loopy transforms your camera in real time, and Loopy Voice changes and translates your voice live in Discord, Zoom and games." />
+  <meta property="og:image" content="icon.png" />
+  <meta name="theme-color" content="#7b5cf0" />
   <link rel="icon" href="icon.png" />
-  <style>
-    :root {
-      --bg: #0b0b10;
-      --card: #14141c;
-      --line: #2a2a36;
-      --text: #f4f4f8;
-      --muted: #a7a7b8;
-      --pink: #ff4d8d;
-      --yellow: #ffd24a;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    }
-    a { color: inherit; }
-    .wrap { max-width: 880px; margin: 0 auto; padding: 28px 20px 64px; }
-    header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-bottom: 18px;
-    }
-    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; }
-    .brand img { width: 40px; height: 40px; border-radius: 12px; }
-    .hero {
-      margin-top: 36px;
-      padding: 36px 28px;
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 20px;
-      text-align: center;
-    }
-    .mark {
-      width: 72px; height: 72px; border-radius: 20px; margin: 0 auto 14px;
-      background: linear-gradient(135deg, var(--pink), var(--yellow));
-      color: #111; font-weight: 800; font-size: 34px; line-height: 72px;
-    }
-    h1 { margin: 0 0 10px; font-size: 40px; letter-spacing: -0.5px; }
-    .lede { margin: 0 auto 22px; max-width: 560px; color: var(--muted); font-size: 17px; line-height: 1.5; }
-    .btn {
-      display: inline-block;
-      background: var(--pink);
-      color: #fff;
-      text-decoration: none;
-      font-weight: 700;
-      padding: 14px 26px;
-      border-radius: 999px;
-    }
-    .btn:hover { filter: brightness(1.08); }
-    .note { margin-top: 12px; color: #6f6f7d; font-size: 13px; }
-    section { margin-top: 28px; }
-    h2 { margin: 0 0 12px; font-size: 22px; }
-    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 18px;
-    }
-    .card h3 { margin: 0 0 8px; font-size: 16px; }
-    .card p, .card li { color: var(--muted); font-size: 14px; line-height: 1.5; }
-    ul { margin: 0; padding-left: 18px; }
-    footer {
-      margin-top: 36px;
-      color: #6f6f7d;
-      font-size: 13px;
-      text-align: center;
-    }
-    @media (max-width: 700px) {
-      h1 { font-size: 32px; }
-      .grid { grid-template-columns: 1fr; }
-    }
-  </style>
+  <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <div class="brand">
-        <img src="icon.png" alt="" />
-        <span>Loopy</span>
-      </div>
-      <a class="btn" href="https://github.com/Ehi404/loop-website/releases/download/loopy-setup2.00/Loopy-Setup-2.00.exe" download>Download for Windows</a>
-    </header>
-
-    <div class="hero">
-      <div class="mark">∞</div>
-      <h1>Loopy</h1>
-      <p class="lede">Real-time camera transformation for your own streams and calls. Pick a character, go live, and send the result to OBS.</p>
-      <a class="btn" href="https://github.com/Ehi404/loop-website/releases/download/loopy-setup2.00/Loopy-Setup-2.00.exe" download>Download for Windows</a>
-      <div class="note">Windows 10 or later. Free to install. Minutes are purchased inside the app.</div>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="icon.png" alt="" /> Loopy</a>
+      <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a><a href="loopy.html">Loopy</a><a href="voice.html">Loopy Voice</a><a href="support.html">Support</a>
+        <a class="btn small" href="download.html">Download</a>
+      </nav>
     </div>
+  </header>
 
-    <section>
-      <h2>What it does</h2>
-      <div class="grid">
-        <div class="card">
-          <h3>Transform your camera</h3>
-          <p>Apply a character to your live camera feed, with lip sync, and use it while you stream.</p>
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">Loopy apps for Windows &amp; Mac</span>
+          <h1>Change how you <span class="grad-text">look</span> and <span class="grad-text">sound</span>. Live.</h1>
+          <p class="lede">Two real-time apps for streams, calls and games. Loopy transforms your camera. Loopy Voice changes your voice and translates what you say as you speak.</p>
+          <div class="dl-row"><a class="btn grad" href="download.html">Download free</a><a class="btn ghost" href="#apps">See the apps</a></div>
+          <p class="note">Free to install. Pay only for the minutes you use, inside the app.</p>
         </div>
-        <div class="card">
-          <h3>OBS ready</h3>
-          <p>Open the OBS browser source from inside the app and drop it into your scene.</p>
+        <div class="mock" aria-hidden="true">
+          <div class="mock-bar"><i></i><i></i><i></i></div>
+          <div class="mock-body">
+            <div class="mock-row"><div class="mock-avatar"></div><div class="mock-lines" style="flex:1"><span style="width:45%"></span><span style="width:70%"></span></div></div>
+            <div class="wave"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+            <div class="bubble me">Hola a todos, ¿cómo están?<small>You said: Hi everyone, how are you?</small></div>
+            <div class="bubble them"><b>They said:</b> Very well, thanks! Good to see you.</div>
+            <div class="mock-btn">● Stop</div>
+          </div>
         </div>
-        <div class="card">
-          <h3>Minutes, not a subscription</h3>
-          <p>Buy time packs in the app. Unused minutes stay on your account.</p>
-        </div>
-        <div class="card">
-          <h3>Your account</h3>
-          <p>Sign up, verify your email, and keep your characters for the next session.</p>
+      </div>
+    </section>
+
+    <section id="apps" class="alt-bg">
+      <div class="wrap">
+        <div class="section-head"><span class="eyebrow">The apps</span><h2>Pick what you need</h2><p>Each app has its own account and minutes. Use one, or both together.</p></div>
+        <div class="products">
+          <div class="product">
+            <div class="p-icon cam"><svg viewBox="0 0 24 24"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div>
+            <h3 style="font-size:26px">Loopy</h3>
+            <p class="muted">Real-time camera transformation for your own streams and calls.</p>
+            <ul>
+              <li>Turn your live camera into a character, with lip sync</li>
+              <li>Send it straight into OBS as a browser source</li>
+              <li>Your characters are saved for next time</li>
+            </ul>
+            <div class="dl-row"><a class="dl" data-dl="loopy" data-os="windows" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.6 10.4 4.6v6.9H3zM11.4 4.4 21 3v8.5h-9.6zM3 12.5h7.4v6.9L3 18.4zM11.4 12.5H21V21l-9.6-1.4z"/></svg><span class="os-text"><span class="os-sub">Download for</span><span class="os-name">Windows</span></span></a><a class="dl alt" data-dl="loopy" data-os="mac" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.7c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span class="os-text"><span class="os-sub">Download for</span><span class="os-name">macOS</span></span></a></div>
+            <a class="more" href="loopy.html">Learn more about Loopy →</a>
+          </div>
+          <div class="product">
+            <div class="p-icon mic"><svg viewBox="0 0 24 24"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v4M8 23h8"/></svg></div>
+            <h3 style="font-size:26px">Loopy Voice</h3>
+            <p class="muted">A live voice changer and translator for Discord, Zoom and games.</p>
+            <ul>
+              <li>Talk in a ready-made voice, or clone your own</li>
+              <li>Speak English, be heard in another language</li>
+              <li>See the other person's replies in English on your screen</li>
+            </ul>
+            <div class="dl-row"><a class="dl" data-dl="voice" data-os="windows" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.6 10.4 4.6v6.9H3zM11.4 4.4 21 3v8.5h-9.6zM3 12.5h7.4v6.9L3 18.4zM11.4 12.5H21V21l-9.6-1.4z"/></svg><span class="os-text"><span class="os-sub">Download for</span><span class="os-name">Windows</span></span></a><a class="dl alt" data-dl="voice" data-os="mac" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.7c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span class="os-text"><span class="os-sub">Download for</span><span class="os-name">macOS</span></span></a></div>
+            <a class="more" href="voice.html">Learn more about Loopy Voice →</a>
+          </div>
         </div>
       </div>
     </section>
 
     <section>
-      <h2>What it must not be used for</h2>
-      <div class="card">
-        <ul>
-          <li>Do not impersonate a real person in a way that could mislead, harm, or defraud anyone.</li>
-          <li>Do not create non-consensual intimate imagery.</li>
-          <li>Do not use it for scams, harassment, or anything illegal.</li>
-          <li>Do not present the transformed video as an unmodified real person.</li>
-        </ul>
-        <p style="margin:12px 0 0">You are responsible for how you use the output. Accounts that break these rules can be closed.</p>
+      <div class="wrap">
+        <div class="section-head"><span class="eyebrow">Why Loopy</span><h2>Built for live, not for later</h2></div>
+        <div class="features"><div class="feature"><div class="f-ic"><svg viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><h3>Real time</h3><p>No recording and uploading. You go live and the change happens as you move and speak.</p></div><div class="feature"><div class="f-ic"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="6"/><path d="M6 12h4M8 10v4M15 11h.01M18 13h.01"/></svg></div><h3>Works with your apps</h3><p>OBS, Discord, Zoom, Google Meet, games: anything that lets you pick a camera or microphone.</p></div><div class="feature"><div class="f-ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div><h3>Pay for what you use</h3><p>Install for free and buy minutes in the app. Pay by card, bank transfer or crypto.</p></div><div class="feature"><div class="f-ic"><svg viewBox="0 0 24 24"><path d="M23 4v6h-6M1 20v-6h6"/><path d="M3.5 9a9 9 0 0 1 14.9-3.4L23 10M1 14l4.6 4.4A9 9 0 0 0 20.5 15"/></svg></div><h3>Updates itself</h3><p>New versions download in the background. You are told when one is ready.</p></div><div class="feature"><div class="f-ic"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>Your account, your data</h3><p>Sign in with email. Delete your account from inside the app at any time.</p></div><div class="feature"><div class="f-ic"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3>Real people for support</h3><p>Stuck? Message us on Telegram at @loopy_support and a person will help you.</p></div></div>
       </div>
     </section>
 
-    <section>
-      <h2>How to start</h2>
-      <div class="card">
-        <ol>
-          <li>Download and install Loopy.</li>
-          <li>Create an account and enter the code sent to your email.</li>
-          <li>Add a character, then buy minutes.</li>
-          <li>Start the transformation and open the OBS browser source.</li>
-        </ol>
-      </div>
-    </section>
+    <section class="tight"><div class="wrap"><div class="cta">
+      <h2>Ready to try Loopy?</h2><p>Download for free and get set up in a few minutes.</p><div class="dl-row"><a class="btn" href="download.html">Go to downloads</a><a class="btn ghost-dark" data-link="telegram" href="https://t.me/loopy_support">Talk to support</a></div>
+    </div></div></section>
 
-    <footer>
-      Loopy · real-time camera transformation<br />
-      By downloading you agree to use the app only for lawful, disclosed purposes.
-    </footer>
-  </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="icon.png" alt="" /> Loopy</a>
+          <p class="muted small" style="margin-top:12px;max-width:300px">Real-time apps that change how you look and sound on streams and calls.</p>
+        </div>
+        <div>
+          <h4>Apps</h4>
+          <ul>
+            <li><a href="loopy.html">Loopy</a></li>
+            <li><a href="voice.html">Loopy Voice</a></li>
+            <li><a href="download.html">Download</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <ul>
+            <li><a href="support.html">Support &amp; FAQ</a></li>
+            <li><a href="support.html#voice-setup">Loopy Voice setup</a></li>
+            <li><a data-link="telegram" href="https://t.me/loopy_support">Telegram @loopy_support</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="legal.html#terms">Terms of use</a></li>
+            <li><a href="legal.html#acceptable-use">Acceptable use</a></li>
+            <li><a href="legal.html#privacy">Privacy</a></li>
+            <li><a href="legal.html#refunds">Payments &amp; refunds</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="fine">
+        <span>© <span data-year>2026</span> Loopy. All rights reserved.</span>
+        <span>Use Loopy apps only for lawful, honest purposes.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="downloads.js"></script>
+  <script src="assets/site.js"></script>
 </body>
 </html>
