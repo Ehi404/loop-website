@@ -9,7 +9,7 @@ window.LOOPY_DOWNLOADS = {
   // Loopy: real-time camera transformation
   loopy: {
     version: '2.00',
-    windows: 'https://github.com/Ehi404/loop-website/releases/download/loopy-setup2.00/Loopy-Setup-2.00.exe',
+    windows: 'https://github.com/Ehi404/loop-website/releases/download/loopy-setup2.00/Loopy-Setup-2.0.0.exe',
     mac: '', // TODO: paste your Loopy Mac download link here (.dmg)
   },
 
