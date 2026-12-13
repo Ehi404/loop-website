@@ -16,7 +16,7 @@ window.LOOPY_DOWNLOADS = {
   // Loopy Voice: live voice changer and translator
   voice: {
     version: '1.0.0',
-    windows: 'https://github.com/Ehi404/loopy-voice-releases/releases/download/v1.0.0/Loopy-Voice-Setup-1.0.0.exe',
+    windows: 'https://github.com/Ehi404/loop-website/releases/download/loopy-voice/Loopy-Voice-Setup-1.0.0.exe',
     mac: '', // Coming soon. Paste the Mac link here when it is ready.
   },
 };
