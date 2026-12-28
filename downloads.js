@@ -8,14 +8,14 @@
 window.LOOPY_DOWNLOADS = {
   // Loopy: real-time camera transformation
   loopy: {
-    version: '2.00',
+    version: '2.1.0',
     windows: 'https://github.com/Ehi404/loop-website/releases/download/loopy-setup2.1.0/Loopy-Setup-2.1.0.exe',
     mac: '', // TODO: paste your Loopy Mac download link here (.dmg)
   },
 
   // Loopy Voice: live voice changer and translator
   voice: {
-    version: '1.0.0',
+    version: '1.0.6',
     windows: 'https://github.com/Ehi404/loopy-voice-releases/releases/download/v1.0.6/Loopy-Voice-Setup-1.0.6.exe',
     mac: '', // Coming soon. Paste the Mac link here when it is ready.
   },
